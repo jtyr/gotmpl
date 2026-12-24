@@ -5,7 +5,7 @@ go 1.26.7
 toolchain go1.27.5
 
 require (
-	github.com/onsi/gomega v1.47.3
+	github.com/onsi/gomega v1.47.4
 	gopkg.in/yaml.v3 v3.0.1
 )
 
